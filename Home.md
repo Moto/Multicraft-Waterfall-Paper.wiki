@@ -8,13 +8,13 @@ Decompress .jar.conf files move them to the Multicraft\config\jar folder.
 
 Download Waterfall #392
 https://papermc.io/downloads#Waterfall
-https://papermc.io/api/v2/projects/waterfall/versions/1.16/builds/391/downloads/waterfall-1.16-392.jar
+https://papermc.io/api/v2/projects/waterfall/versions/1.16/builds/392/downloads/waterfall-1.16-392.jar
 
 Rename Waterfall to waterfall.jar
 
 Download PaperMC #414
 https://papermc.io/downloads#Paper-1.16
-https://papermc.io/api/v2/projects/paper/versions/1.16.4/builds/406/downloads/paper-1.16.4-414.jar
+https://papermc.io/api/v2/projects/paper/versions/1.16.4/builds/414/downloads/paper-1.16.4-414.jar
 
 Rename Paper to paper.jar
 
