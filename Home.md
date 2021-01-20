@@ -2,7 +2,7 @@ Welcome to the Multicraft Waterfall/PaperMC Config wiki!
 
 Setup
 
-Minecraft 1.16.4
+Minecraft 1.16.5
 
 Decompress .jar.conf files move them to the Multicraft\config\jar folder.
 
@@ -12,9 +12,9 @@ https://papermc.io/api/v2/projects/waterfall/versions/1.16/builds/392/downloads/
 
 Rename Waterfall to waterfall.jar
 
-Download PaperMC #414
+Download PaperMC #436
 https://papermc.io/downloads#Paper-1.16
-https://papermc.io/api/v2/projects/paper/versions/1.16.4/builds/414/downloads/paper-1.16.4-414.jar
+https://papermc.io/api/v2/projects/paper/versions/1.16.5/builds/436/downloads/paper-1.16.5-436.jar
 
 Rename Paper to paper.jar
 
